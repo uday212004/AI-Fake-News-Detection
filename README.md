@@ -12,7 +12,7 @@ The application analyzes news articles, headlines, and URLs to classify whether 
 - Text Analysis
 
 Analyze any news headline or article.
-
+ 
 - URL Analysis
 
 Paste a news article URL and automatically extract article content.
